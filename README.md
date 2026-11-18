@@ -21,12 +21,12 @@ npm run dev
 
 ## 🌐 Demo
 
-👉 https://portfolio.jrmemo.com
+👉 https://portfolio.junior-dev.site/
 
 ## 👨‍💻 Author
 
 Junior Alcarraz Montes
 
-- [🌐 Portfolio:](https://portfolio.jrmemo.com)
+- [🌐 Portfolio:](https://portfolio.junior-dev.site/)
 - [💼 LinkedIn:](https://www.linkedin.com/in/junioralcarraz/)
 - [🐙 GitHub:](https://github.com/alcarraz301997)
