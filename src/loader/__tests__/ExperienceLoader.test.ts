@@ -36,4 +36,14 @@ describe('ExperienceLoader', () => {
       expect(experiences[0].start_year).toBeGreaterThanOrEqual(experiences[1].start_year);
     }
   });
+
+  it('returns the semi-senior backend role as the most recent experience in both languages', () => {
+    const esExperiences = getExperiences('es');
+    expect(esExperiences[0].company).toBe('Odiseo_Tech');
+    expect(esExperiences[0].title).toBe('Desarrollador backend - Semisenior');
+
+    const enExperiences = getExperiences('en');
+    expect(enExperiences[0].company).toBe('Odiseo_Tech');
+    expect(enExperiences[0].title).toBe('Backend Developer - Semisenior');
+  });
 });
